@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodotti - PILATI MERCH</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="immagini/logo white.png">
+</head>
+<body>
+    <!-- Intestazione con logo-->
+    <header>
+        <div class="container">
+            <div class="header-contenuto">
+                <img src="immagini/logo.png" alt="Logo CFS" class="logo">
+                <div class="testi-header">
+                    <h1>PILATI MERCH</h1>
+                    <p class="sottotitolo">Cooperativa Formativa Scolastica</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu di navigazione -->
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="prodotti.html" class="attivo">Prodotti</a>
+            <a href="offerte.html">Offerte</a>
+            <a href="contatti.html">Contatti</a>
+        </nav>
+    </header>
+
+    <!-- Sezione Prodotti -->
+    <section class="sezione">
+        <div class="container">
+            <h2>I Nostri Prodotti</h2>
+            <p class="introduzione">Ecco il nostro catalogo completo!
+            <br>i nostri prodotti sono creati dalla <a class="cooperativa" href="https://prositcoop.it/la-cooperativa/la-cooperativa">cooperativa Prosit di Bolzano</a>
+            <br>i nostri ricavi andranno alla <a class="cooperativa" href="https://www.fondazionetrentinaautismo.it/chi-siamo/">fondazione trentina per l'autismo</a>
+            <br>🔍non dimenticarti di guardare il menù "offerte" ;)</p>
+
+            <div class="griglia-prodotti">
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup T-shirt Nera fronte2.png" alt="maglietta vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup T-shirt Nera retro2.png" alt="maglietta vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Maglietta</h3>
+                <p>Maglietta in cotone di alta qualità, pensata per il massimo comfort quotidiano.
+                  Resistente nel tempo, mantiene forma e stile lavaggio dopo lavaggio.
+                  Realizzata con tessuti organici e soluzioni a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€18,00</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup T-shirt Nera fronte.png" alt="maglietta vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup T-shirt Nera retro.png" alt="maglietta vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Maglietta</h3>
+                <p>Maglietta in cotone di alta qualità, pensata per il massimo comfort quotidiano.
+                  Resistente nel tempo, mantiene forma e stile lavaggio dopo lavaggio.
+                  Realizzata con tessuti organici e soluzioni a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€18,00</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup T-shirt Nera fronte3.png" alt="maglietta vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup T-shirt Nera retro3.png" alt="maglietta vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Maglietta</h3>
+                <p>Maglietta in cotone di alta qualità, pensata per il massimo comfort quotidiano.
+                  Resistente nel tempo, mantiene forma e stile lavaggio dopo lavaggio.
+                  Realizzata con tessuti organici e soluzioni a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€18,00</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+            </div>
+            <div class="prodotto">
+              <div class="carosello">
+                  <div class="carosello-contenitore">
+                      <img src="immagini/Mockup T-shirt Nera fronte4.png" alt="maglietta vista 1" class="immagine-prodotto attiva">
+                      <img src="immagini/Mockup T-shirt Nera retro4.png" alt="maglietta vista 2" class="immagine-prodotto">
+                  </div>
+                  <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                  <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+              </div>
+              <div class="indicatori">
+                 <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                 <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+             </div>
+              <h3>Maglietta</h3>
+              <p>Maglietta in cotone di alta qualità, pensata per il massimo comfort quotidiano.
+                Resistente nel tempo, mantiene forma e stile lavaggio dopo lavaggio.
+                Realizzata con tessuti organici e soluzioni a basso impatto ambientale.
+                <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+              <p class="prezzo">€18,00</p>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+            </div>
+            <div class="prodotto">
+              <div class="carosello">
+                  <div class="carosello-contenitore">
+                      <img src="immagini/T-shirt Bianca fronte.png" alt="maglietta vista 1" class="immagine-prodotto attiva">
+                      <img src="immagini/T-shirt Bianca retro.png" alt="maglietta vista 2" class="immagine-prodotto">
+                  </div>
+                  <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                  <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+              </div>
+              <div class="indicatori">
+                 <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                 <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+             </div>
+              <h3>Maglietta</h3>
+              <p>Maglietta in cotone di alta qualità, pensata per il massimo comfort quotidiano.
+                Resistente nel tempo, mantiene forma e stile lavaggio dopo lavaggio.
+                Realizzata con tessuti organici e soluzioni a basso impatto ambientale.
+                <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+              <p class="prezzo">€18,00</p>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+            </div>
+            <div class="prodotto">
+              <div class="carosello">
+                <div class="carosello-contenitore">
+                  <img src="immagini/Mockup felpa Nera fronte2.png" alt="felpa vista 1" class="immagine-prodotto attiva">
+                  <img src="immagini/Mockup felpa Nera retro2.png" alt="felpa vista 2" class="immagine-prodotto">
+                </div>
+                  <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                  <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                  <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                  <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+                 </div>
+                  <h3>Felpa</h3>
+                  <p>Felpa in cotone premium, ideale per comfort e durata in ogni stagione.
+                    Progettata per accompagnarti a lungo, senza rinunciare allo stile.
+                    Realizzata con materiali sostenibili e tessuti a basso impatto ambientale.
+                    <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                  <p class="prezzo">€36,60</p>
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup felpa Nera fronte3.png" alt="felpa vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup felpa Nera retro3.png" alt="felpa vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Felpa</h3>
+                <p>Felpa in cotone premium, ideale per comfort e durata in ogni stagione.
+                  Progettata per accompagnarti a lungo, senza rinunciare allo stile.
+                  Realizzata con materiali sostenibili e tessuti a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€36,60</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup felpa Nera fronte4.png" alt="felpa vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup felpa Nera retro4.png" alt="felpa vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Felpa</h3>
+                <p>Felpa in cotone premium, ideale per comfort e durata in ogni stagione.
+                  Progettata per accompagnarti a lungo, senza rinunciare allo stile.
+                  Realizzata con materiali sostenibili e tessuti a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€36,60</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                <div class="carosello">
+                    <div class="carosello-contenitore">
+                        <img src="immagini/Mockup felpa Nera fronte5.png" alt="felpa vista 1" class="immagine-prodotto attiva">
+                        <img src="immagini/Mockup felpa Nera retro5.png" alt="felpa vista 2" class="immagine-prodotto">
+                    </div>
+                    <button class="freccia freccia-sinistra" onclick="scorriCarosello(this, -1)">❮</button>
+                    <button class="freccia freccia-destra" onclick="scorriCarosello(this, 1)">❯</button>
+                </div>
+                <div class="indicatori">
+                   <span class="pallino attivo" onclick="vaiAPagina(this, 0)"></span>
+                   <span class="pallino" onclick="vaiAPagina(this, 1)"></span>
+               </div>
+                <h3>Felpa</h3>
+                <p>Felpa in cotone premium, ideale per comfort e durata in ogni stagione.
+                  Progettata per accompagnarti a lungo, senza rinunciare allo stile.
+                  Realizzata con materiali sostenibili e tessuti a basso impatto ambientale.
+                  <br><strong>Taglie disponibili:</strong> XS, S, M, L, XL</p>
+                <p class="prezzo">€36,60</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                  <img src="immagini/borsa nera.png" alt="Shopper" class="immagine-prodotto">
+                  <h3>Shopper</h3>
+                  <p>Shopper in cotone resistente, pratica e pensata per l’uso quotidiano.
+                    Durevole e affidabile, perfetta per accompagnarti ovunque.
+                    Prodotta con materiali organici e soluzioni rispettose dell’ambiente.</p>
+                  <p class="prezzo">€15,00</p>
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+              <div class="prodotto">
+                  <img src="immagini/borsa bianca.png" alt="Shopper" class="immagine-prodotto">
+                  <h3>Shopper</h3>
+                  <p>Shopper in cotone resistente, pratica e pensata per l’uso quotidiano.
+                    Durevole e affidabile, perfetta per accompagnarti ovunque.
+                    Prodotta con materiali organici e soluzioni rispettose dell’ambiente.</p>
+                  <p class="prezzo">€15,00</p>
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfR5xMN8r9DCD6UqbGPxuzzQACfxLYIpd0tpcINim0-UFi97g/viewform?usp=header" class="bottone-acquista" target="_blank">PREORDINA</a>
+              </div>
+            </div>
+            <div class="box-info">
+                <h3>Come Acquistare</h3>
+                <p>Acquista i nostri prodotti compilando il modulo collegato ad ogni prodotto.
+                <br>⚠️una volta preordinato un prodotto sarà necessario <strong>anticipare l'intera somma del bene acquistato in denaro contante</strong>
+                <br>⚠️assicurati di inserire <strong>il nome e la email corrette</strong> quando compili il modulo in modo da poter essere ricontattato</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- fondo pagina -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PILATI MERCH - Cooperativa Formativa Scolastica</p>
+        </div>
+    </footer>
+    <script>
+    // Funzione per scorrere il carosello con le frecce
+    function scorriCarosello(button, direzione) {
+        const prodotto = button.closest('.prodotto');
+        const carosello = prodotto.querySelector('.carosello');
+        cambiaImmagine(prodotto, direzione);
+    }
+
+    // Funzione per andare a una pagina specifica
+    function vaiAPagina(pallino, indice) {
+        const prodotto = pallino.closest('.prodotto');
+        const immagini = prodotto.querySelectorAll('.immagine-prodotto');
+        const pallini = prodotto.querySelectorAll('.pallino');
+
+        // Rimuovi tutte le classi attive
+        immagini.forEach(img => img.classList.remove('attiva'));
+        pallini.forEach(p => p.classList.remove('attivo'));
+
+        // Attiva l'immagine e il pallino selezionati
+        immagini[indice].classList.add('attiva');
+        pallini[indice].classList.add('attivo');
+    }
+
+    // Funzione per cambiare l'immagine
+    function cambiaImmagine(prodotto, direzione) {
+        const immagini = prodotto.querySelectorAll('.immagine-prodotto');
+        const pallini = prodotto.querySelectorAll('.pallino');
+        let indiceAttivo = 0;
+
+        // Trova l'immagine attualmente attiva
+        immagini.forEach((img, index) => {
+            if (img.classList.contains('attiva')) {
+                indiceAttivo = index;
+            }
+        });
+
+        // Rimuovi la classe attiva dall'immagine e pallino correnti
+        immagini[indiceAttivo].classList.remove('attiva');
+        pallini[indiceAttivo].classList.remove('attivo');
+
+        // Calcola il nuovo indice
+        indiceAttivo = indiceAttivo + direzione;
+
+        // Gestisci il loop circolare
+        if (indiceAttivo < 0) {
+            indiceAttivo = immagini.length - 1;
+        } else if (indiceAttivo >= immagini.length) {
+            indiceAttivo = 0;
+        }
+
+        // Aggiungi la classe attiva alla nuova immagine e pallino
+        immagini[indiceAttivo].classList.add('attiva');
+        pallini[indiceAttivo].classList.add('attivo');
+    }
+    </script>
+</body>
+</html>
